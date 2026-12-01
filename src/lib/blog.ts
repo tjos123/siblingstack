@@ -1262,6 +1262,23 @@ export const posts: PostMeta[] = [
     category: "budget",
     readingTimeMinutes: 7,
   },
+  {
+    slug: "sibling-names-that-work-well-together",
+    title: "Sibling Names That Work Well Together: A Practical (Not Cutesy) Guide",
+    description:
+      "Matching sibling names doesn't mean rhyming or a shared theme. Here's a practical way to think about how two names actually function together in daily life — labeled cubbies, forms, rhyming mix-ups, and future siblings included — not just how they sound on paper.",
+    keywords: [
+      "sibling names that work well together",
+      "sibling name ideas close in age",
+      "matching sibling names",
+      "sibling names same initial",
+      "how to choose sibling names",
+      "names for two kids close in age",
+    ],
+    publishedAt: "2026-12-02",
+    category: "social",
+    readingTimeMinutes: 7,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1278,6 +1295,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "mom-group-parents-two-kids-close-in-age": ["mom group", "mom friends", "community", "two under two", "postpartum support", "isolation"],
   "emergency-go-bag-two-kids-close-in-age": ["emergency prep", "go bag", "safety", "two under two", "water storage", "family plan"],
   "clothing-budget-two-kids-overlapping-sizes": ["clothing budget", "hand-me-downs", "sizes", "consignment", "budget", "growth"],
+  "sibling-names-that-work-well-together": ["sibling names", "baby names", "naming", "family", "age gap"],
   "high-chair-roundup": ["high chair", "feeding", "mealtimes"],
   "car-seat-two-different-sizes": ["car seat", "car safety"],
   "convertible-car-seats-2026": ["car seat", "car safety"],

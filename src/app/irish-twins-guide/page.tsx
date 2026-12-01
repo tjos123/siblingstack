@@ -176,6 +176,7 @@ const library = [
       { href: "/blog/one-on-one-time-each-kid-close-in-age", label: "Protecting One-on-One Time With Each Kid Close in Age" },
       { href: "/blog/milestones-10-month-age-gap", label: "Milestones With a 10-Month Age Gap" },
       { href: "/blog/how-to-tell-toddler-new-baby-is-coming", label: "How to Tell a Toddler a New Baby Is Coming: Age-Appropriate Scripts" },
+      { href: "/blog/sibling-names-that-work-well-together", label: "Sibling Names That Work Well Together: A Practical (Not Cutesy) Guide" },
     ],
   },
   {

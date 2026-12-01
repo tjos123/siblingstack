@@ -7866,6 +7866,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "sibling-names-that-work-well-together": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Sibling Names That Work Well Together: A Practical (Not Cutesy) Guide",
+      description:
+        "Matching sibling names doesn't mean rhyming or a shared theme. Here's a practical way to think about how two names actually function together in daily life — labeled cubbies, forms, rhyming mix-ups, and future siblings included — not just how they sound on paper.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/sibling-names-that-work-well-together",
+      },
+      keywords:
+        "sibling names that work well together, sibling name ideas close in age, matching sibling names, sibling names same initial, how to choose sibling names",
+      articleSection: "Family & Social",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is it a problem for siblings to share the same first initial?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not inherently, but it's worth weighing the practical side — labeled belongings and initial-based paperwork can cause mix-ups, especially once both kids are in the same daycare or school setting. Some families love the connective feel of it and never find it an issue; it's a genuine trade-off either way, not a clear right answer.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I check if two names will actually be confusing to say out loud?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Say both names quickly, several times, the way you'd actually call them across a park or up a flight of stairs — listen for both the starting sound and the ending, since rhyming names can blur together just as easily as names that start the same way.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does it matter if my toddler can't pronounce the new baby's name correctly?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not in any lasting way — a toddler-invented nickname or mispronunciation that sticks is common and usually becomes an affectionate part of the sibling relationship rather than a problem to correct.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {
