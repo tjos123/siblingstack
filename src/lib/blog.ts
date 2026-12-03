@@ -1279,6 +1279,24 @@ export const posts: PostMeta[] = [
     category: "social",
     readingTimeMinutes: 7,
   },
+  {
+    slug: "daycare-illness-rotation-two-kids-under-two",
+    title:
+      "Daycare Illness Rotation: Surviving the First Winter With Two Kids Under Two",
+    description:
+      "The first winter of daycare with two kids under two often feels like one continuous illness. Here's why the rotation happens, the actual numbers behind it, what's normal versus worth a doctor's visit, and how to get through it without burning out.",
+    keywords: [
+      "daycare illness rotation two kids under two",
+      "toddler daycare colds per year",
+      "sick days two under two",
+      "daycare winter illnesses",
+      "lingering cough after cold",
+      "when to call pediatrician frequent illness",
+    ],
+    publishedAt: "2026-12-03",
+    category: "health",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1296,6 +1314,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "emergency-go-bag-two-kids-close-in-age": ["emergency prep", "go bag", "safety", "two under two", "water storage", "family plan"],
   "clothing-budget-two-kids-overlapping-sizes": ["clothing budget", "hand-me-downs", "sizes", "consignment", "budget", "growth"],
   "sibling-names-that-work-well-together": ["sibling names", "baby names", "naming", "family", "age gap"],
+  "daycare-illness-rotation-two-kids-under-two": ["daycare illness", "colds", "health", "sick days", "two under two", "winter"],
   "high-chair-roundup": ["high chair", "feeding", "mealtimes"],
   "car-seat-two-different-sizes": ["car seat", "car safety"],
   "convertible-car-seats-2026": ["car seat", "car safety"],

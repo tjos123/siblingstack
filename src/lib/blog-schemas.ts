@@ -7920,6 +7920,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "daycare-illness-rotation-two-kids-under-two": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Daycare Illness Rotation: Surviving the First Winter With Two Kids Under Two",
+      description:
+        "The first winter of daycare with two kids under two often feels like one continuous illness. Here's why the rotation happens, the actual numbers behind it, what's normal versus worth a doctor's visit, and how to get through it without burning out.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/daycare-illness-rotation-two-kids-under-two",
+      },
+      keywords:
+        "daycare illness rotation two kids under two, toddler daycare colds per year, sick days two under two, daycare winter illnesses, lingering cough after cold",
+      articleSection: "Health & Illness",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How many colds a year is actually normal for a toddler in daycare?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Somewhere in the 8–12 range is common for daycare-attending toddlers and preschoolers, compared to roughly 6–8 for kids not in group care and 2–3 for adults. It's a wide normal range, and the upper end of it doesn't indicate a problem on its own.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I know if a lingering cough is a new illness or leftover from the last one?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A cough can reasonably last up to six weeks after a cold resolves, so a cough alone, without new fever or other fresh symptoms, is more likely a lingering tail than a new infection.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "When does frequent illness actually warrant a doctor's visit rather than just riding out the daycare rotation?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Worth raising with your pediatrician if illnesses are running well beyond about 12 a year, growth or weight gain seems off, hospitalization or IV antibiotics keep being needed, or a specific illness genuinely isn't improving after about four weeks.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {
