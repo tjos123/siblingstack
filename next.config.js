@@ -123,6 +123,36 @@ const GEAR_REDIRECTS = DEFERRED_GEAR_SLUGS.map((slug) => ({
   },
 ]);
 
+// Legacy /blog URLs removed in the September 2026 Lovevery restructure. Their
+// content now lives in the /reviews/lovevery cluster, but the old paths are
+// still crawled (and were linked from other guides), so send them to the
+// closest current page instead of returning a 404.
+const LEGACY_BLOG_REDIRECTS = [
+  {
+    source: "/blog/lovevery-subscription-worth-it-two-kids-under-two",
+    destination: "/reviews/lovevery/lovevery-two-under-two-box-by-box-audit",
+    statusCode: 301,
+  },
+  {
+    source: "/blog/skip-every-other-lovevery-play-kit-11-month-age-gap",
+    destination:
+      "/reviews/lovevery/lovevery-portal-skip-pause-calibration-blueprint",
+    statusCode: 301,
+  },
+  {
+    source: "/blog/hoppi-box-vs-monti-kids-10-month-old-newborn-playroom",
+    destination:
+      "/reviews/lovevery/beyond-lovevery-monti-kids-hoppi-box-kiwico-panda-crates",
+    statusCode: 301,
+  },
+  {
+    source: "/blog/lovevery-vs-buying-separate-amazon-toys-irish-twins",
+    destination:
+      "/reviews/lovevery/lovevery-vs-amazon-diy-montessori-12-month-experiment",
+    statusCode: 301,
+  },
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   pageExtensions: ["ts", "tsx", "js", "jsx", "md", "mdx"],
@@ -193,6 +223,7 @@ const nextConfig = {
         destination: "/tools/wake-window-calculator",
         permanent: true,
       },
+      ...LEGACY_BLOG_REDIRECTS,
       ...GEAR_REDIRECTS,
     ];
   },
