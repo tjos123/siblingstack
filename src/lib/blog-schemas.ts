@@ -7974,6 +7974,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "road-trip-nap-schedule-toddler-newborn": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Road Trip Nap Schedule for a Toddler and Newborn With Different Sleep Needs",
+      description:
+        "A toddler's one predictable nap and a newborn's unpredictable feed-sleep cycle rarely line up on their own. Here's how to actually plan road trip timing around both — including the car-seat safety limit that caps your driving blocks regardless of either kid's schedule.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/road-trip-nap-schedule-toddler-newborn",
+      },
+      keywords:
+        "road trip nap schedule toddler and newborn, road trip with newborn and toddler, newborn car seat two hour limit, toddler nap car travel, long drive with baby and toddler",
+      articleSection: "Travel",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How long can a newborn safely stay in a car seat during a road trip?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "General pediatric guidance points to around two hours at a stretch for a young infant, due to the effect the semi-reclined position can have on head positioning and breathing — worth treating as a real stopping point, not just a comfort preference, even if the baby is sleeping soundly.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it okay to breastfeed or bottle-feed while someone else drives?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No — feeding should happen with the car fully stopped, not while it's in motion, regardless of who's driving. It's not safe to have an infant unbuckled or held while the vehicle is moving.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Should we drive straight through on a very long trip, or split it into two days?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For drives much beyond 6–7 hours, splitting into two days is often worth the extra cost, especially with a newborn — a single marathon driving day tends to leave both kids (and the driving adult) more depleted than the schedule saved is worth.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

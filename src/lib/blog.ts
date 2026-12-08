@@ -22,7 +22,8 @@ export interface PostMeta {
     | "milestones"
     | "screen"
     | "social"
-    | "emergency";
+    | "emergency"
+    | "travel";
   readingTimeMinutes: number;
 }
 
@@ -1297,6 +1298,24 @@ export const posts: PostMeta[] = [
     category: "health",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "road-trip-nap-schedule-toddler-newborn",
+    title:
+      "Road Trip Nap Schedule for a Toddler and Newborn With Different Sleep Needs",
+    description:
+      "A toddler's one predictable nap and a newborn's unpredictable feed-sleep cycle rarely line up on their own. Here's how to actually plan road trip timing around both — including the car-seat safety limit that caps your driving blocks regardless of either kid's schedule.",
+    keywords: [
+      "road trip nap schedule toddler and newborn",
+      "road trip with newborn and toddler",
+      "newborn car seat two hour limit",
+      "toddler nap car travel",
+      "long drive with baby and toddler",
+      "road trip stop planning kids",
+    ],
+    publishedAt: "2026-12-09",
+    category: "travel",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1315,6 +1334,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "clothing-budget-two-kids-overlapping-sizes": ["clothing budget", "hand-me-downs", "sizes", "consignment", "budget", "growth"],
   "sibling-names-that-work-well-together": ["sibling names", "baby names", "naming", "family", "age gap"],
   "daycare-illness-rotation-two-kids-under-two": ["daycare illness", "colds", "health", "sick days", "two under two", "winter"],
+  "road-trip-nap-schedule-toddler-newborn": ["road trip", "naps", "car seat safety", "travel", "newborn", "toddler"],
   "high-chair-roundup": ["high chair", "feeding", "mealtimes"],
   "car-seat-two-different-sizes": ["car seat", "car safety"],
   "convertible-car-seats-2026": ["car seat", "car safety"],
@@ -1868,6 +1888,7 @@ export const CATEGORY_LABEL: Record<PostMeta["category"], string> = {
   screen: "Screen Time",
   social: "Family & Social",
   emergency: "Emergency Prep",
+  travel: "Travel",
 };
 
 export const CATEGORY_COLOR: Record<PostMeta["category"], string> = {
@@ -1885,4 +1906,5 @@ export const CATEGORY_COLOR: Record<PostMeta["category"], string> = {
   screen: "#5C8F6E",
   social: "#C98A5E",
   emergency: "#B3564A",
+  travel: "#4F86A8",
 };
