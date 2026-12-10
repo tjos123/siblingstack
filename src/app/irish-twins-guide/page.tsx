@@ -167,6 +167,7 @@ const library = [
       { href: "/blog/feeding-schedule-two-different-ages", label: "Feeding Schedule for Two Different Ages" },
       { href: "/blog/feeding-newborn-entertaining-toddler-activities", label: "Feeding the Newborn While Entertaining the Toddler: Activities" },
       { href: "/blog/starting-solids-second-baby-while-nursing-toddler", label: "Starting Solids for the Second Kid While Still Nursing the First" },
+      { href: "/blog/meal-prep-toddler-baby-starting-purees", label: "Meal Prep for a Toddler and a Baby Starting Purees at the Same Time" },
     ],
   },
   {

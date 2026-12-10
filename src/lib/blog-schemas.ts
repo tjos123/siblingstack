@@ -8028,6 +8028,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "meal-prep-toddler-baby-starting-purees": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Meal Prep for a Toddler and a Baby Starting Purees at the Same Time",
+      description:
+        "Two kids, two very different eating stages, and only so much time to cook. Here's how to actually batch meal prep when a toddler's regular meals and a baby's first purees overlap — including the storage times and no-salt rule most efficiency tips skip.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/meal-prep-toddler-baby-starting-purees",
+      },
+      keywords:
+        "meal prep toddler and baby starting purees, batch cooking for baby and toddler, homemade baby food storage times, no salt baby food rule, shared meals toddler and baby",
+      articleSection: "Feeding & Solids",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How long can homemade baby puree actually stay in the fridge or freezer?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Generally about 1–2 days in the fridge and up to 3–4 months in the freezer for fruit and vegetable purees; meat and egg purees are more perishable and are best used within about a day from the fridge or a month from the freezer. Label batches with the date so you're not guessing later.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it really necessary to leave salt out of the baby's portion, or is that overly cautious?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It's a genuine health guideline, not extra caution — a young infant's kidneys aren't developed enough to process much sodium, so keeping the baby's portion unsalted (and pulling it before seasoning goes into the toddler's version) is worth treating as a firm rule.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I just mash a portion of whatever my toddler is eating for the baby?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Often yes, once the baby's past first purees — but check the toddler meal for honey and for choking-hazard shapes like whole grapes or nuts first, since mashing alone doesn't address either of those, and skip or substitute rather than trying to adapt them.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

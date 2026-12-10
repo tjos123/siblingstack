@@ -23,7 +23,8 @@ export interface PostMeta {
     | "screen"
     | "social"
     | "emergency"
-    | "travel";
+    | "travel"
+    | "feeding";
   readingTimeMinutes: number;
 }
 
@@ -1316,6 +1317,24 @@ export const posts: PostMeta[] = [
     category: "travel",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "meal-prep-toddler-baby-starting-purees",
+    title:
+      "Meal Prep for a Toddler and a Baby Starting Purees at the Same Time",
+    description:
+      "Two kids, two very different eating stages, and only so much time to cook. Here's how to actually batch meal prep when a toddler's regular meals and a baby's first purees overlap — including the storage times and no-salt rule most efficiency tips skip.",
+    keywords: [
+      "meal prep toddler and baby starting purees",
+      "batch cooking for baby and toddler",
+      "homemade baby food storage times",
+      "no salt baby food rule",
+      "shared meals toddler and baby",
+      "meal prep two kids different ages",
+    ],
+    publishedAt: "2026-12-11",
+    category: "feeding",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1443,6 +1462,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "diaper-bag-setup-two-kids-in-diapers": ["diaper bag", "gear", "organization", "two kids", "toddler", "newborn", "packing", "errands"],
   "toy-rotation-storage-toddler-baby-playroom": ["toy rotation", "storage", "playroom", "toddler", "baby", "organization", "safety"],
   "toddler-fever-newborn-still-nursing-what-to-do-first": ["fever", "toddler", "newborn", "nursing", "breastfeeding", "illness", "safety", "hydration"],
+  "meal-prep-toddler-baby-starting-purees": ["meal prep", "starting solids", "purees", "batch cooking", "food safety", "feeding"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {
@@ -1889,6 +1909,7 @@ export const CATEGORY_LABEL: Record<PostMeta["category"], string> = {
   social: "Family & Social",
   emergency: "Emergency Prep",
   travel: "Travel",
+  feeding: "Feeding & Solids",
 };
 
 export const CATEGORY_COLOR: Record<PostMeta["category"], string> = {
@@ -1907,4 +1928,5 @@ export const CATEGORY_COLOR: Record<PostMeta["category"], string> = {
   social: "#C98A5E",
   emergency: "#B3564A",
   travel: "#4F86A8",
+  feeding: "#8FA85C",
 };
