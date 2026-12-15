@@ -233,6 +233,7 @@ const library = [
     items: [
       { href: "/blog/nursing-while-pregnant-second-baby", label: "Nursing While Pregnant With Baby Number Two" },
       { href: "/blog/postpartum-recovery-pregnant-again", label: "Postpartum Recovery When You're Pregnant Again Right Away" },
+      { href: "/blog/postpartum-recovery-active-toddler-in-house", label: "Postpartum Recovery With an Active Toddler in the House: A Realistic Plan" },
       { href: "/blog/daycare-illness-rotation-two-kids-under-two", label: "Daycare Illness Rotation: Surviving the First Winter With Two Kids Under Two" },
     ],
   },

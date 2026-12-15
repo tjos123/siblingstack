@@ -8082,6 +8082,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "postpartum-recovery-active-toddler-in-house": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Postpartum Recovery With an Active Toddler in the House: A Realistic Plan",
+      description:
+        "Postpartum recovery guidance assumes rest, but a toddler who wants to climb on you doesn't pause for it. Here's how to actually protect recovery time with an active toddler in the house — including the actual lifting guidelines and warning signs most toddler-focused advice leaves out.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/postpartum-recovery-active-toddler-in-house",
+      },
+      keywords:
+        "postpartum recovery with active toddler in the house, c-section lifting toddler, postpartum bleeding after lifting toddler, postpartum recovery two under two, toddler climbing on mom postpartum",
+      articleSection: "Postpartum & Work",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How long after a C-section should I avoid lifting my toddler?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "General guidance points to around four weeks for \"nothing heavier than the baby,\" which typically rules out lifting a toddler for that stretch, though your own doctor's guidance based on your specific healing takes priority over a general timeline.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it normal for bleeding to increase after I've been more active with my toddler?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It's common enough to treat as a genuine signal — an uptick in bleeding after physical activity, including lifting a toddler, usually means scaling that activity back rather than continuing because it happened once without an obvious problem.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What symptoms mean I should call my doctor rather than just pushing through a hard recovery day?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A fever, incision redness or pain that's worsening, heavy bleeding with large clots, or bleeding that picks back up after tapering off are all worth a call. So is persistent difficulty coping or sleeping — postpartum support isn't only for physical symptoms.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

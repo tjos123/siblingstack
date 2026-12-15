@@ -24,7 +24,8 @@ export interface PostMeta {
     | "social"
     | "emergency"
     | "travel"
-    | "feeding";
+    | "feeding"
+    | "postpartum";
   readingTimeMinutes: number;
 }
 
@@ -1335,6 +1336,24 @@ export const posts: PostMeta[] = [
     category: "feeding",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "postpartum-recovery-active-toddler-in-house",
+    title:
+      "Postpartum Recovery With an Active Toddler in the House: A Realistic Plan",
+    description:
+      "Postpartum recovery guidance assumes rest, but a toddler who wants to climb on you doesn't pause for it. Here's how to actually protect recovery time with an active toddler in the house — including the actual lifting guidelines and warning signs most toddler-focused advice leaves out.",
+    keywords: [
+      "postpartum recovery with active toddler in the house",
+      "c-section lifting toddler",
+      "postpartum bleeding after lifting toddler",
+      "postpartum recovery two under two",
+      "toddler climbing on mom postpartum",
+      "postpartum warning signs",
+    ],
+    publishedAt: "2026-12-16",
+    category: "postpartum",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1463,6 +1482,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "toy-rotation-storage-toddler-baby-playroom": ["toy rotation", "storage", "playroom", "toddler", "baby", "organization", "safety"],
   "toddler-fever-newborn-still-nursing-what-to-do-first": ["fever", "toddler", "newborn", "nursing", "breastfeeding", "illness", "safety", "hydration"],
   "meal-prep-toddler-baby-starting-purees": ["meal prep", "starting solids", "purees", "batch cooking", "food safety", "feeding"],
+  "postpartum-recovery-active-toddler-in-house": ["postpartum recovery", "c-section", "lifting", "toddler", "bleeding", "doctor warning signs"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {
@@ -1910,6 +1930,7 @@ export const CATEGORY_LABEL: Record<PostMeta["category"], string> = {
   emergency: "Emergency Prep",
   travel: "Travel",
   feeding: "Feeding & Solids",
+  postpartum: "Postpartum & Work",
 };
 
 export const CATEGORY_COLOR: Record<PostMeta["category"], string> = {
@@ -1929,4 +1950,5 @@ export const CATEGORY_COLOR: Record<PostMeta["category"], string> = {
   emergency: "#B3564A",
   travel: "#4F86A8",
   feeding: "#8FA85C",
+  postpartum: "#8B6B93",
 };
