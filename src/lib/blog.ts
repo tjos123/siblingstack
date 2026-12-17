@@ -1354,6 +1354,24 @@ export const posts: PostMeta[] = [
     category: "postpartum",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "stair-gate-safety-toddler-crawling-baby",
+    title:
+      "Stair Gates and Shared Spaces: Safety Setup for a Mobile Toddler and a Crawling Baby",
+    description:
+      "A single stair gate setup rarely works for both a toddler who can climb and a baby who can't yet navigate stairs safely. Here's how to actually configure shared spaces for both stages at once — including the hardware-vs-pressure distinction most gate advice assumes you already know.",
+    keywords: [
+      "stair gate safety toddler and crawling baby",
+      "hardware mounted vs pressure mounted stair gate",
+      "best stair gate top of stairs",
+      "baby gate for toddler and baby",
+      "accordion baby gate unsafe",
+      "when to install stair gates",
+    ],
+    publishedAt: "2026-12-18",
+    category: "safety",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1483,6 +1501,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "toddler-fever-newborn-still-nursing-what-to-do-first": ["fever", "toddler", "newborn", "nursing", "breastfeeding", "illness", "safety", "hydration"],
   "meal-prep-toddler-baby-starting-purees": ["meal prep", "starting solids", "purees", "batch cooking", "food safety", "feeding"],
   "postpartum-recovery-active-toddler-in-house": ["postpartum recovery", "c-section", "lifting", "toddler", "bleeding", "doctor warning signs"],
+  "stair-gate-safety-toddler-crawling-baby": ["stair gate", "baby gate", "babyproofing", "stairs", "crawling baby", "toddler", "safety"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {

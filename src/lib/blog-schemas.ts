@@ -8136,6 +8136,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "stair-gate-safety-toddler-crawling-baby": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Stair Gates and Shared Spaces: Safety Setup for a Mobile Toddler and a Crawling Baby",
+      description:
+        "A single stair gate setup rarely works for both a toddler who can climb and a baby who can't yet navigate stairs safely. Here's how to actually configure shared spaces for both stages at once — including the hardware-vs-pressure distinction most gate advice assumes you already know.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/stair-gate-safety-toddler-crawling-baby",
+      },
+      keywords:
+        "stair gate safety toddler and crawling baby, hardware mounted vs pressure mounted stair gate, best stair gate top of stairs, baby gate for toddler and baby, accordion baby gate unsafe",
+      articleSection: "Safety",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Can I use a pressure-mounted gate at the top of the stairs if I install it carefully?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No — pressure-mounted gates aren't rated for the top of stairs regardless of installation care, since they can still be pushed out of position. Hardware-mounted is the only recommended option for that specific location; pressure-mounted is fine at the bottom of stairs or in doorways.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it safe to reuse an old baby gate from my first child for my second?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually, as long as it's not an outdated accordion-style gate with diamond-shaped wooden openings (a known head-entrapment hazard) and it still has visible ASTM/JPMA certification. If you're unsure of its age or origin, replacing it is the safer default.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "When should stair gates actually go up?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Around 6 months, or as soon as a baby starts sitting up and scooting — not after crawling is already fully underway. In a household with an already-active toddler, that installation window is easy to let slip since there's more going on generally.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

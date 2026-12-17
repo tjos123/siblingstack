@@ -224,6 +224,7 @@ const library = [
     heading: "🛡️ Safety & Bonding",
     items: [
       { href: "/blog/babyproofing-toddler-toys-choking-hazard-baby", label: "Babyproofing When a Toddler's Toys Are a Choking Hazard" },
+      { href: "/blog/stair-gate-safety-toddler-crawling-baby", label: "Stair Gates and Shared Spaces: Safety Setup for a Mobile Toddler and a Crawling Baby" },
       { href: "/blog/involve-toddler-newborn-care-without-resentment", label: "Involving a Toddler in Newborn Care Without Resentment" },
       { href: "/blog/quarantine-sick-toddler-newborn-small-apartment", label: "Quarantine a Sick Toddler From a Newborn (Small Apartment)" },
     ],
