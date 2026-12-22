@@ -1372,6 +1372,24 @@ export const posts: PostMeta[] = [
     category: "safety",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "grandparent-visits-two-kids-close-in-age",
+    title:
+      "Grandparent Visits With Two Kids Close in Age: Setting Expectations in Advance",
+    description:
+      "Grandparents who raised kids with a bigger age gap often expect a different visit than two-under-two actually allows. Here's how to set expectations before they arrive — including the safety-guideline updates worth covering gently, not just the logistics.",
+    keywords: [
+      "grandparent visits with two kids close in age",
+      "setting expectations with grandparents new baby",
+      "grandparent safety guidelines baby sleep",
+      "old crib car seat grandparents",
+      "grandparent favoritism toddler new baby",
+      "grandparent help two under two",
+    ],
+    publishedAt: "2026-12-23",
+    category: "bonding",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1502,6 +1520,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "meal-prep-toddler-baby-starting-purees": ["meal prep", "starting solids", "purees", "batch cooking", "food safety", "feeding"],
   "postpartum-recovery-active-toddler-in-house": ["postpartum recovery", "c-section", "lifting", "toddler", "bleeding", "doctor warning signs"],
   "stair-gate-safety-toddler-crawling-baby": ["stair gate", "baby gate", "babyproofing", "stairs", "crawling baby", "toddler", "safety"],
+  "grandparent-visits-two-kids-close-in-age": ["grandparents", "visits", "expectations", "safe sleep", "favoritism", "two under two", "bonding"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {

@@ -8190,6 +8190,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "grandparent-visits-two-kids-close-in-age": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Grandparent Visits With Two Kids Close in Age: Setting Expectations in Advance",
+      description:
+        "Grandparents who raised kids with a bigger age gap often expect a different visit than two-under-two actually allows. Here's how to set expectations before they arrive — including the safety-guideline updates worth covering gently, not just the logistics.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/grandparent-visits-two-kids-close-in-age",
+      },
+      keywords:
+        "grandparent visits with two kids close in age, setting expectations with grandparents new baby, grandparent safety guidelines baby sleep, old crib car seat grandparents, grandparent favoritism toddler new baby",
+      articleSection: "Sibling Bonding & Family",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How do I bring up updated safety guidelines without it feeling like criticism?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Frame it as information that changed, not a correction of how they raised their own kids — \"the guidance on this actually changed a lot in the last decade or two\" tends to land better than anything that sounds like a judgment of past choices.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it safe to use a crib or car seat a grandparent has kept from years ago?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Worth checking before use rather than assuming it's fine — cribs made before the mid-1980s often don't meet current safety standards, drop-side cribs aren't considered safe at all now, and any long-stored gear should be checked for recalls or expiration before a baby uses it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What should be on a written info sheet for a grandparent watching the kids?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Feeding amounts and timing, any allergies, your pediatrician's contact information, and an emergency contact if you're not reachable — the same basics you'd leave for any caregiver, regardless of how experienced they are.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

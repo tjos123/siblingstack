@@ -178,6 +178,7 @@ const library = [
       { href: "/blog/milestones-10-month-age-gap", label: "Milestones With a 10-Month Age Gap" },
       { href: "/blog/how-to-tell-toddler-new-baby-is-coming", label: "How to Tell a Toddler a New Baby Is Coming: Age-Appropriate Scripts" },
       { href: "/blog/sibling-names-that-work-well-together", label: "Sibling Names That Work Well Together: A Practical (Not Cutesy) Guide" },
+      { href: "/blog/grandparent-visits-two-kids-close-in-age", label: "Grandparent Visits With Two Kids Close in Age: Setting Expectations in Advance" },
     ],
   },
   {
