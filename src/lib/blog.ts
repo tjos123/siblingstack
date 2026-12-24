@@ -1390,6 +1390,24 @@ export const posts: PostMeta[] = [
     category: "bonding",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "hotel-room-sleep-setup-two-kids-close-in-age",
+    title:
+      "Hotel Room Sleep Setup for Two Kids Close in Age (No Pack N' Play Fights)",
+    description:
+      "One hotel room, two kids at different sleep stages, and a toddler who can climb out of anything designed to contain a baby. Here's how to actually configure the room so both kids sleep — including the closet-and-bathroom trick most parents only learn by accident.",
+    keywords: [
+      "hotel room sleep setup two kids close in age",
+      "pack n play in hotel bathroom",
+      "hotel crib sheet size",
+      "toddler and baby share hotel room",
+      "hotel sleep with two kids",
+      "baby time zone adjustment travel",
+    ],
+    publishedAt: "2026-12-25",
+    category: "travel",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1521,6 +1539,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "postpartum-recovery-active-toddler-in-house": ["postpartum recovery", "c-section", "lifting", "toddler", "bleeding", "doctor warning signs"],
   "stair-gate-safety-toddler-crawling-baby": ["stair gate", "baby gate", "babyproofing", "stairs", "crawling baby", "toddler", "safety"],
   "grandparent-visits-two-kids-close-in-age": ["grandparents", "visits", "expectations", "safe sleep", "favoritism", "two under two", "bonding"],
+  "hotel-room-sleep-setup-two-kids-close-in-age": ["hotel", "travel", "sleep setup", "pack n play", "white noise", "time zones", "blackout curtains"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {

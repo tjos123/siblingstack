@@ -8244,6 +8244,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "hotel-room-sleep-setup-two-kids-close-in-age": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Hotel Room Sleep Setup for Two Kids Close in Age (No Pack N' Play Fights)",
+      description:
+        "One hotel room, two kids at different sleep stages, and a toddler who can climb out of anything designed to contain a baby. Here's how to actually configure the room so both kids sleep — including the closet-and-bathroom trick most parents only learn by accident.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/hotel-room-sleep-setup-two-kids-close-in-age",
+      },
+      keywords:
+        "hotel room sleep setup two kids close in age, pack n play in hotel bathroom, hotel crib sheet size, toddler and baby share hotel room, hotel sleep with two kids",
+      articleSection: "Travel",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is it actually safe to put a baby's pack n' play in a hotel closet or bathroom?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It's a widely used approach among experienced traveling parents, as long as the door is left cracked or propped rather than shut all the way, so the space stays ventilated. It's the airflow, not the enclosed space itself, that matters for safety.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do hotels provide sheets for cribs and pack n' plays?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not reliably, and when they do, it's easy to end up with the wrong size — crib sheets and pack n' play sheets aren't interchangeable. Packing your own fitted sheet sized to whichever setup you're using avoids a last-minute scramble.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long does it actually take a toddler or baby to adjust to a new time zone?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A common rule of thumb is about one day per hour of time difference, so a several-hour shift is realistically a multi-day adjustment rather than something that resolves after one night's sleep.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {
