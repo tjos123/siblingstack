@@ -1408,6 +1408,24 @@ export const posts: PostMeta[] = [
     category: "travel",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "weaning-toddler-when-new-baby-arrives",
+    title:
+      "Weaning a Toddler When a New Baby Arrives: Timing and Scripts",
+    description:
+      "Weaning a toddler right as a new baby arrives can feel like forcing two big changes at once. Here's how to think about the timing, what to actually say, and how to wean gradually enough to protect your own body too.",
+    keywords: [
+      "weaning toddler when new baby arrives",
+      "weaning toddler during pregnancy",
+      "gradual weaning toddler schedule",
+      "don't offer don't refuse weaning",
+      "mastitis prevention weaning",
+      "toddler weaning scripts",
+    ],
+    publishedAt: "2026-12-30",
+    category: "feeding",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1540,6 +1558,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "stair-gate-safety-toddler-crawling-baby": ["stair gate", "baby gate", "babyproofing", "stairs", "crawling baby", "toddler", "safety"],
   "grandparent-visits-two-kids-close-in-age": ["grandparents", "visits", "expectations", "safe sleep", "favoritism", "two under two", "bonding"],
   "hotel-room-sleep-setup-two-kids-close-in-age": ["hotel", "travel", "sleep setup", "pack n play", "white noise", "time zones", "blackout curtains"],
+  "weaning-toddler-when-new-baby-arrives": ["weaning", "nursing", "toddler", "new baby", "pregnancy", "feeding", "tandem nursing"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {

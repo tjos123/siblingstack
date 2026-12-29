@@ -8298,6 +8298,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "weaning-toddler-when-new-baby-arrives": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Weaning a Toddler When a New Baby Arrives: Timing and Scripts",
+      description:
+        "Weaning a toddler right as a new baby arrives can feel like forcing two big changes at once. Here's how to think about the timing, what to actually say, and how to wean gradually enough to protect your own body too.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/weaning-toddler-when-new-baby-arrives",
+      },
+      keywords:
+        "weaning toddler when new baby arrives, weaning toddler during pregnancy, gradual weaning toddler schedule, don't offer don't refuse weaning, mastitis prevention weaning",
+      articleSection: "Feeding & Solids",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Why is gradual weaning recommended over stopping all at once?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Mainly for your own physical comfort and health — abrupt weaning raises the risk of engorgement, clogged ducts, and mastitis, since your body needs time to reduce milk supply in response to fewer feedings, not all at once.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long should I wait between dropping each feeding?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A common pace is about 3 to 5 days between dropping one feeding and the next, adjusting slower if you're noticing discomfort or your toddler is showing more resistance than usual.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Will my toddler naturally nurse less once I'm pregnant, or do I need to actively wean?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Many toddlers do nurse less or self-wean partway through a pregnancy, often around the fourth month, as supply and comfort both shift with pregnancy hormones — though plenty of families also continue nursing through pregnancy and into tandem nursing afterward, which is a reasonable choice for most pregnancies as well.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

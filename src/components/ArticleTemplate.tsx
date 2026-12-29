@@ -518,6 +518,14 @@ function renderMarkdown(
         }
       }
 
+      if (block.startsWith(">")) {
+        const inner = block
+          .split(/\n/)
+          .map((l) => l.replace(/^>\s?/, ""))
+          .join(" ");
+        return `<blockquote><p>${inlineFormat(inner)}</p></blockquote>`;
+      }
+
       if (block.startsWith("- ") || block.startsWith("* ")) {
         const items = block
           .split(/\n/)
