@@ -8352,6 +8352,60 @@ const schemas: Record<string, Schema> = {
       ],
     },
   ],
+  "splitting-parental-leave-toddler-at-home": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline:
+        "Splitting Parental Leave When You Have a Toddler at Home Too",
+      description:
+        "Parental leave planning usually assumes leave is entirely about the new baby. With a toddler also at home, the math and the timing both change. Here's how to think about splitting it — including what FMLA and state paid leave actually allow.",
+      author: { "@type": "Person", name: "James T. Reilly" },
+      publisher: {
+        "@type": "Organization",
+        name: "Sibling Stack",
+        url: "https://www.siblingstack.com",
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id":
+          "https://www.siblingstack.com/blog/splitting-parental-leave-toddler-at-home",
+      },
+      keywords:
+        "splitting parental leave with toddler at home, staggered parental leave, FMLA 12 weeks unpaid, state paid family leave programs, intermittent parental leave",
+      articleSection: "Postpartum & Work",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Does FMLA guarantee paid leave?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No — FMLA itself is unpaid; it guarantees job protection and continued health benefits for up to 12 weeks. Paid leave, if available to you, comes either from a state paid family leave program or your employer's own policy, layered on top of FMLA's job protection.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can parental leave be split into separate blocks instead of one continuous stretch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Sometimes — this is called intermittent leave. Federal FMLA generally requires employer agreement for it, though several states allow some intermittent use without needing that permission. It's worth asking HR directly rather than assuming leave has to be taken all at once.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a deadline for using parental leave after the birth?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Under FMLA, leave generally needs to be used within one year of the birth — worth keeping in mind if you're planning to hold part of a parent's leave back for later in a staggered plan.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export function getBlogSchema(slug: string): Schema | null {

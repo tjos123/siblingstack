@@ -341,6 +341,7 @@ const library = [
     heading: "💼 Returning to Work",
     items: [
       { href: "/blog/returning-to-work-newborn-toddler-still-in-diapers", label: "Returning to Work With a Newborn and a Toddler Still in Diapers" },
+      { href: "/blog/splitting-parental-leave-toddler-at-home", label: "Splitting Parental Leave When You Have a Toddler at Home Too" },
     ],
   },
 ];

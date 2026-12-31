@@ -1426,6 +1426,24 @@ export const posts: PostMeta[] = [
     category: "feeding",
     readingTimeMinutes: 8,
   },
+  {
+    slug: "splitting-parental-leave-toddler-at-home",
+    title:
+      "Splitting Parental Leave When You Have a Toddler at Home Too",
+    description:
+      "Parental leave planning usually assumes leave is entirely about the new baby. With a toddler also at home, the math and the timing both change. Here's how to think about splitting it — including what FMLA and state paid leave actually allow.",
+    keywords: [
+      "splitting parental leave with toddler at home",
+      "staggered parental leave",
+      "FMLA 12 weeks unpaid",
+      "state paid family leave programs",
+      "intermittent parental leave",
+      "PTO supplement paid leave",
+    ],
+    publishedAt: "2027-01-01",
+    category: "postpartum",
+    readingTimeMinutes: 8,
+  },
 ];
 
 const POST_TOPICS: Record<string, string[]> = {
@@ -1559,6 +1577,7 @@ const POST_TOPICS: Record<string, string[]> = {
   "grandparent-visits-two-kids-close-in-age": ["grandparents", "visits", "expectations", "safe sleep", "favoritism", "two under two", "bonding"],
   "hotel-room-sleep-setup-two-kids-close-in-age": ["hotel", "travel", "sleep setup", "pack n play", "white noise", "time zones", "blackout curtains"],
   "weaning-toddler-when-new-baby-arrives": ["weaning", "nursing", "toddler", "new baby", "pregnancy", "feeding", "tandem nursing"],
+  "splitting-parental-leave-toddler-at-home": ["parental leave", "FMLA", "paid family leave", "staggered leave", "intermittent leave", "postpartum", "work"],
 };
 
 export function getPost(slug: string): PostMeta | undefined {
